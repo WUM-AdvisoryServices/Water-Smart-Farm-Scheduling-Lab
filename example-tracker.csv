@@ -1,0 +1,2 @@
+grower_id,plot_id,week,observed_date,phase,crop_stage,rain_context,planned_action,actual_decision,runtime_minutes,flow_value,flow_unit,decision_reason
+WF-001,P1,3,2027-05-10,pilot,example_stage,recent_rain,irrigate,defer,,,,extension_review
