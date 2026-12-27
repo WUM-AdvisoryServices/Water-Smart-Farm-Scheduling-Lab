@@ -1,0 +1,48 @@
+{
+  "project": "Water-Smart Farm Scheduling Lab",
+  "audience": "Growers and an agricultural extension specialist",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    6
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Consenting growers (12 planned)",
+            "percent": null
+          },
+          {
+            "label": "Local agricultural extension specialist",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "One area with growers of the same crop",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
