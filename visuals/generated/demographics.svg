@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="394" viewBox="0 0 680 394" role="img" aria-labelledby="title desc">
+<title id="title">Demographic suitability</title><desc id="desc">Target population for Water-Smart Farm Scheduling Lab. README.md and PILOT_PLAN.md · planning assumptions pending field validation</desc>
+<rect width="680" height="394" rx="16" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="48" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start">Demographic suitability</text>
+<text x="32" y="78" font-size="17" fill="#0f172a" font-weight="600" text-anchor="start">Growers and an agricultural extension specialist</text>
+<text x="32" y="101" font-size="15" fill="#334155" font-weight="400" text-anchor="start">README.md and PILOT_PLAN.md · planning assumptions pending field</text>
+<text x="32" y="122" font-size="15" fill="#334155" font-weight="400" text-anchor="start">validation</text>
+<path d="M32 152H648" stroke="#cbd5e1"/>
+<text x="32" y="174" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Target groups</text>
+<text x="32" y="201" font-size="15" fill="#334155" font-weight="400" text-anchor="start">Consenting growers (12 planned)</text>
+<text x="32" y="221" font-size="15" fill="#334155" font-weight="400" text-anchor="start">Local agricultural extension specialist</text>
+<text x="32" y="241" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Target category · share unspecified</text>
+<path d="M32 266H648" stroke="#cbd5e1"/>
+<text x="32" y="288" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Planned setting</text>
+<text x="32" y="315" font-size="15" fill="#334155" font-weight="400" text-anchor="start">One area with growers of the same crop</text>
+<text x="32" y="335" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Target category · share unspecified</text>
+<text x="32" y="369" font-size="14" fill="#334155" font-weight="400" text-anchor="start">Shares are shown separately for each dimension.</text>
+</g>
+</svg>
